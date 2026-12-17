@@ -15,10 +15,20 @@ I build web applications for businesses and schools. I work mainly with PHP, MyS
 | **Zehaan Learning Platform** | Worked on learner access, course delivery and live-class attendance workflows for an ICT programme. | School project |
 | **TaskVibe** | An earlier PHP project with task and leave-request screens. | [Browse the source](https://github.com/moyo2/Task_management_system) |
 
+## Open-source utilities
+
+Small tools that run locally, with sample data and MIT licenses.
+
+- [Stock CSV Check](https://github.com/moyo2/stock-csv-check) catches invalid stock records and duplicate SKUs before import.
+- [Restock Calculator](https://github.com/moyo2/restock-calculator) estimates reorder points and rounds order quantities to supplier pack sizes.
+- [Ledger Pair](https://github.com/moyo2/ledger-pair) compares CSV exports and flags unmatched entries, differences, and duplicate references.
+- [CSV Share Preview](https://github.com/moyo2/csv-share-preview) removes selected columns from a separate copy before sharing.
+- [Handoff Overlap](https://github.com/moyo2/handoff-overlap) finds shared work hours across time zones.
+
 ## More code samples
 
 - [Laravel Notes Book](https://github.com/moyo2/laravel_notes_app): a learning project with authenticated note routes and profile pages.
-- [Creative Space preview](https://github.com/moyo2/creative-spacezm-preview): a static creator directory and marketplace concept.
+- [Creative Space preview](https://github.com/moyo2/creative-spacezm-preview): a static creator directory and marketplace preview, forked from [M3SAH](https://github.com/M3SAH/creative-spacezm-preview).
 
 ## What I can help with
 
