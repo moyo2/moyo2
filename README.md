@@ -15,6 +15,11 @@ I build web applications for businesses and schools. I work mainly with PHP, MyS
 | **Zehaan Learning Platform** | Worked on learner access, course delivery and live-class attendance workflows for an ICT programme. | School project |
 | **TaskVibe** | An earlier PHP project with task and leave-request screens. | [Browse the source](https://github.com/moyo2/Task_management_system) |
 
+## More code samples
+
+- [Laravel Notes Book](https://github.com/moyo2/laravel_notes_app): a learning project with authenticated note routes and profile pages.
+- [Creative Space preview](https://github.com/moyo2/creative-spacezm-preview): a static creator directory and marketplace concept.
+
 ## What I can help with
 
 - Maintaining and improving PHP/MySQL websites and business applications
