@@ -13,7 +13,7 @@ I build web applications for businesses and schools. I work mainly with PHP, MyS
 | **XORERP** | A modular ERP in development. I work on inventory and point of sale, invoicing and payment workflows, and permissions for multi-branch businesses. | Product project in development |
 | **Zambia Revenue Authority Smart Invoice** | From Dec 2025 to Nov 2026, I supported an IT manager remotely in troubleshooting problems with a Smart Invoice integration. | Client implementation details are private |
 | **Zehaan Learning Platform** | Worked on learner access, course delivery and live-class attendance workflows for an ICT programme. | School project |
-| **TaskVibe** | An earlier PHP project with task and leave-request screens. | [Browse the source](https://github.com/moyo2/Task_management_system) |
+| **TaskVibe Leave Desk** | A runnable PHP and SQLite showcase: submit a leave request, review it as a separate fictional user, and see the decision history. | [Run the demo locally](https://github.com/moyo2/Task_management_system/tree/main/showcase) |
 
 ## Open-source utilities
 
